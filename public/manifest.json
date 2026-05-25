@@ -1,0 +1,18 @@
+{
+  "name": "Yamaha TT-R125",
+  "short_name": "TT-R125",
+  "description": "Q&A for the Yamaha TT-R125E / LE service manual",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f0f10",
+  "theme_color": "#003d7a",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

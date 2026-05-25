@@ -1,0 +1,11 @@
+{
+  "name": "ducati-998-manual",
+  "version": "1.0.0",
+  "description": "Personal Q&A app for the Ducati 998 workshop manual",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  }
+}
